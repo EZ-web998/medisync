@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: medisync-api
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:medisync}?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 25MB
+
+server:
+  port: ${SERVER_PORT:8080}
+
+app:
+  document:
+    storage-dir: ${DOCUMENT_STORAGE_DIR:uploads/documents}
+  jwt:
+    secret: ${JWT_SECRET:change-this-in-production}
+    expiration-minutes: ${JWT_EXPIRATION:120}
+  google:
+    client-id: ${GOOGLE_CLIENT_ID:}
+  cors:
+    allowed-origins:
+      - ${CORS_ORIGIN_WEB:http://localhost:4200}
+      - ${CORS_ORIGIN_MOBILE:http://localhost:3000}
