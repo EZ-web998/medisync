@@ -1,0 +1,68 @@
+# ============================================
+# MediSync Monorepo .gitignore
+# ============================================
+
+# --- Environment & Secrets ---
+.env
+.env.local
+.env.*.local
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Java / Spring Boot (backend/) ---
+backend/target/
+*.jar
+*.war
+*.class
+*.log
+backend/uploads/
+
+# --- Maven ---
+.mvn/wrapper/maven-wrapper.jar
+
+# --- Node.js (frontend/ & mobile/) ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.npm
+
+# --- Angular (frontend/) ---
+frontend/dist/
+frontend/.angular/
+frontend/.sass-cache/
+
+# --- React Native / Expo (mobile/) ---
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# --- Flutter Archive ---
+archive/flutter-mobile/.dart_tool/
+archive/flutter-mobile/build/
+archive/flutter-mobile/.packages
+
+# --- Testing ---
+coverage/
+*.lcov
+
+# --- Claude Code ---
+.claude/
