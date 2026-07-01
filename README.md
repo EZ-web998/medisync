@@ -129,18 +129,21 @@ flowchart LR
 
 ## Screenshots
 
-> Screenshots coming soon. See [Portfolio Recommendations](docs/improvement_roadmap.md#portfolio-recommendations) for the list of screens to capture.
+### Web Application
 
-<!-- 
-Uncomment and update paths when screenshots are added:
-| Mobile Login | Mobile Dashboard | Appointment Booking |
+| Login | Establishment Management | Staff Management |
 |:---:|:---:|:---:|
-| ![Login](screenshots/mobile-login.png) | ![Dashboard](screenshots/mobile-dashboard.png) | ![Booking](screenshots/mobile-booking.png) |
+| ![Login](screenshots/web-login.png) | ![Establishment](screenshots/web-admin-establishment.png) | ![Users](screenshots/web-admin-users.png) |
 
-| Admin Dashboard | Doctor View | Audit Logs |
-|:---:|:---:|:---:|
-| ![Admin](screenshots/web-admin.png) | ![Doctor](screenshots/web-doctor.png) | ![Audit](screenshots/web-audit.png) |
--->
+| Doctor Planning | Doctor Consultations |
+|:---:|:---:|
+| ![Planning](screenshots/web-doctor-planning.png) | ![Consultations](screenshots/web-doctor-consultations.png) |
+
+### Mobile Application
+
+| Patient Dashboard |
+|:---:|
+| ![Dashboard](screenshots/mobile-dashboard.png) |
 
 ---
 

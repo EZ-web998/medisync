@@ -127,6 +127,26 @@ flowchart LR
 
 ---
 
+## Captures d'ecran
+
+### Application Web
+
+| Connexion | Gestion Etablissement | Gestion du Personnel |
+|:---:|:---:|:---:|
+| ![Connexion](screenshots/web-login.png) | ![Etablissement](screenshots/web-admin-establishment.png) | ![Personnel](screenshots/web-admin-users.png) |
+
+| Planning Medecin | Consultations |
+|:---:|:---:|
+| ![Planning](screenshots/web-doctor-planning.png) | ![Consultations](screenshots/web-doctor-consultations.png) |
+
+### Application Mobile
+
+| Tableau de bord Patient |
+|:---:|
+| ![Tableau de bord](screenshots/mobile-dashboard.png) |
+
+---
+
 ## Demarrage rapide
 
 ### Prerequis
